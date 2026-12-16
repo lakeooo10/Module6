@@ -1,3 +1,4 @@
+<img width="836" height="110" alt="sc2" src="https://github.com/user-attachments/assets/777b7fac-10eb-4d88-a7cb-b8f0e113c30d" />
 # Module 6 – GNU Coreutils 9.7
 
 ## Problem Statement
